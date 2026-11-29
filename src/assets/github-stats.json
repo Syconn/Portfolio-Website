@@ -2,32 +2,32 @@
     "public_repos": 55,
     "years_of_experience": "7+",
     "languages": [
-        "Python",
-        "mcfunction",
         "Java",
         "GLSL",
+        "Python",
+        "mcfunction",
         "C",
+        "C#",
         "TypeScript",
         "CSS",
         "JavaScript",
         "HTML",
-        "C#",
         "C++",
+        "CMake",
+        "Batchfile",
+        "Makefile",
+        "MoonScript",
         "Objective-C++",
         "GAP",
         "ShaderLab",
         "HLSL",
-        "CMake",
+        "Shell",
         "Mathematica",
         "Lua",
-        "Kotlin",
-        "Shell",
-        "Makefile",
-        "MoonScript",
-        "Batchfile"
+        "Kotlin"
     ],
     "total_languages": 23,
-    "lines_of_code": "1509210+",
+    "lines_of_code": "1509314+",
     "top_languages": [
         {
             "name": "JavaScript",
@@ -46,8 +46,8 @@
         },
         {
             "name": "Java",
-            "lines": 66574,
-            "percent": 4.41
+            "lines": 66676,
+            "percent": 4.42
         },
         {
             "name": "Python",
@@ -71,7 +71,7 @@
         },
         {
             "name": "Gradle",
-            "lines": 2834,
+            "lines": 2841,
             "percent": 0.19
         },
         {
@@ -80,43 +80,8 @@
             "percent": 0.12
         }
     ],
-    "total_contributions": 415,
+    "total_contributions": 417,
     "contributions": [
-        {
-            "date": "2025-11-23",
-            "count": 0,
-            "level": 0
-        },
-        {
-            "date": "2025-11-24",
-            "count": 0,
-            "level": 0
-        },
-        {
-            "date": "2025-11-25",
-            "count": 0,
-            "level": 0
-        },
-        {
-            "date": "2025-11-26",
-            "count": 0,
-            "level": 0
-        },
-        {
-            "date": "2025-11-27",
-            "count": 0,
-            "level": 0
-        },
-        {
-            "date": "2025-11-28",
-            "count": 0,
-            "level": 0
-        },
-        {
-            "date": "2025-11-29",
-            "count": 0,
-            "level": 0
-        },
         {
             "date": "2025-11-30",
             "count": 0,
@@ -1934,6 +1899,11 @@
         },
         {
             "date": "2026-11-28",
+            "count": 2,
+            "level": 1
+        },
+        {
+            "date": "2026-11-29",
             "count": 0,
             "level": 0
         }
@@ -1945,7 +1915,7 @@
         },
         {
             "name": "StatsRepo",
-            "commits": 23
+            "commits": 24
         },
         {
             "name": "CodeSort",
