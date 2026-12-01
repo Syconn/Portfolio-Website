@@ -2,29 +2,29 @@
     "public_repos": 55,
     "years_of_experience": "7+",
     "languages": [
+        "Java",
+        "GLSL",
+        "Python",
+        "mcfunction",
         "TypeScript",
-        "CSS",
         "JavaScript",
         "HTML",
         "C++",
         "CMake",
+        "CSS",
         "C",
-        "Batchfile",
-        "Python",
-        "Java",
-        "Shell",
         "Makefile",
+        "Mathematica",
         "C#",
+        "Lua",
+        "Kotlin",
+        "Shell",
+        "Batchfile",
+        "MoonScript",
         "Objective-C++",
         "GAP",
         "ShaderLab",
-        "HLSL",
-        "GLSL",
-        "mcfunction",
-        "MoonScript",
-        "Mathematica",
-        "Lua",
-        "Kotlin"
+        "HLSL"
     ],
     "total_languages": 23,
     "lines_of_code": "1509314+",
@@ -1909,6 +1909,11 @@
         },
         {
             "date": "2026-11-30",
+            "count": 0,
+            "level": 0
+        },
+        {
+            "date": "2026-12-01",
             "count": 0,
             "level": 0
         }
