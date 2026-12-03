@@ -4,27 +4,27 @@
     "languages": [
         "Java",
         "GLSL",
-        "C",
-        "Makefile",
+        "Python",
+        "mcfunction",
         "TypeScript",
         "JavaScript",
         "HTML",
-        "Python",
-        "C++",
-        "CMake",
         "CSS",
-        "Mathematica",
+        "C",
+        "C++",
+        "Makefile",
         "C#",
+        "CMake",
+        "Batchfile",
+        "Mathematica",
         "Lua",
         "Kotlin",
         "Shell",
-        "Batchfile",
-        "mcfunction",
+        "MoonScript",
         "Objective-C++",
         "GAP",
         "ShaderLab",
-        "HLSL",
-        "MoonScript"
+        "HLSL"
     ],
     "total_languages": 23,
     "lines_of_code": "1509314+",
@@ -1919,6 +1919,11 @@
         },
         {
             "date": "2026-12-02",
+            "count": 0,
+            "level": 0
+        },
+        {
+            "date": "2026-12-03",
             "count": 0,
             "level": 0
         }
