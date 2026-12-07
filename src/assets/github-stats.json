@@ -8,23 +8,23 @@
         "CSS",
         "JavaScript",
         "HTML",
+        "mcfunction",
         "C",
         "Makefile",
-        "Python",
-        "mcfunction",
         "C++",
         "CMake",
         "Batchfile",
+        "Python",
         "C#",
-        "Objective-C++",
-        "GAP",
-        "ShaderLab",
-        "HLSL",
-        "Shell",
         "MoonScript",
         "Mathematica",
         "Lua",
-        "Kotlin"
+        "Kotlin",
+        "Shell",
+        "Objective-C++",
+        "GAP",
+        "ShaderLab",
+        "HLSL"
     ],
     "total_languages": 23,
     "lines_of_code": "1509314+",
@@ -80,7 +80,7 @@
             "percent": 0.12
         }
     ],
-    "total_contributions": 417,
+    "total_contributions": 400,
     "contributions": [
         {
             "date": "2025-12-07",
@@ -305,7 +305,7 @@
         {
             "date": "2026-01-20",
             "count": 7,
-            "level": 2
+            "level": 3
         },
         {
             "date": "2026-01-21",
@@ -990,7 +990,7 @@
         {
             "date": "2026-06-06",
             "count": 10,
-            "level": 3
+            "level": 4
         },
         {
             "date": "2026-06-07",
@@ -1005,7 +1005,7 @@
         {
             "date": "2026-06-09",
             "count": 7,
-            "level": 2
+            "level": 3
         },
         {
             "date": "2026-06-10",
@@ -1290,12 +1290,12 @@
         {
             "date": "2026-08-05",
             "count": 10,
-            "level": 3
+            "level": 4
         },
         {
             "date": "2026-08-06",
             "count": 7,
-            "level": 2
+            "level": 3
         },
         {
             "date": "2026-08-07",
@@ -1835,7 +1835,7 @@
         {
             "date": "2026-11-22",
             "count": 7,
-            "level": 2
+            "level": 3
         },
         {
             "date": "2026-11-23",
@@ -1904,6 +1904,11 @@
         },
         {
             "date": "2026-12-06",
+            "count": 0,
+            "level": 0
+        },
+        {
+            "date": "2026-12-07",
             "count": 0,
             "level": 0
         }
