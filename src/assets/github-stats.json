@@ -3,24 +3,24 @@
     "years_of_experience": "7+",
     "languages": [
         "mcfunction",
-        "Java",
-        "GLSL",
         "Python",
-        "C++",
         "TypeScript",
         "CSS",
         "JavaScript",
+        "HTML",
+        "Java",
+        "GLSL",
+        "C++",
         "CMake",
         "C",
-        "Batchfile",
-        "HTML",
         "Makefile",
+        "Batchfile",
         "C#",
+        "MoonScript",
         "Mathematica",
         "Lua",
         "Kotlin",
         "Shell",
-        "MoonScript",
         "Objective-C++",
         "GAP",
         "ShaderLab",
@@ -82,41 +82,6 @@
     ],
     "total_contributions": 400,
     "contributions": [
-        {
-            "date": "2025-12-07",
-            "count": 3,
-            "level": 1
-        },
-        {
-            "date": "2025-12-08",
-            "count": 2,
-            "level": 1
-        },
-        {
-            "date": "2025-12-09",
-            "count": 0,
-            "level": 0
-        },
-        {
-            "date": "2025-12-10",
-            "count": 0,
-            "level": 0
-        },
-        {
-            "date": "2025-12-11",
-            "count": 0,
-            "level": 0
-        },
-        {
-            "date": "2025-12-12",
-            "count": 0,
-            "level": 0
-        },
-        {
-            "date": "2025-12-13",
-            "count": 0,
-            "level": 0
-        },
         {
             "date": "2025-12-14",
             "count": 0,
@@ -1934,6 +1899,11 @@
         },
         {
             "date": "2026-12-12",
+            "count": 0,
+            "level": 0
+        },
+        {
+            "date": "2026-12-13",
             "count": 0,
             "level": 0
         }
