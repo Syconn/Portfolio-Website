@@ -2,25 +2,25 @@
     "public_repos": 55,
     "years_of_experience": "7+",
     "languages": [
-        "Java",
-        "GLSL",
-        "mcfunction",
-        "C++",
-        "CMake",
-        "Python",
-        "C",
-        "Makefile",
         "TypeScript",
         "CSS",
         "JavaScript",
         "HTML",
-        "Batchfile",
+        "Java",
+        "GLSL",
+        "C",
+        "Makefile",
+        "Python",
+        "C++",
         "MoonScript",
         "Mathematica",
         "C#",
         "Lua",
         "Kotlin",
         "Shell",
+        "CMake",
+        "Batchfile",
+        "mcfunction",
         "Objective-C++",
         "GAP",
         "ShaderLab",
@@ -80,7 +80,7 @@
             "percent": 0.12
         }
     ],
-    "total_contributions": 395,
+    "total_contributions": 398,
     "contributions": [
         {
             "date": "2025-12-14",
@@ -1909,6 +1909,11 @@
         },
         {
             "date": "2026-12-14",
+            "count": 3,
+            "level": 1
+        },
+        {
+            "date": "2026-12-15",
             "count": 0,
             "level": 0
         }
