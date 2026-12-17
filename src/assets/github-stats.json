@@ -4,23 +4,23 @@
     "languages": [
         "Java",
         "GLSL",
-        "mcfunction",
-        "C++",
-        "CMake",
-        "Python",
         "TypeScript",
+        "CSS",
         "JavaScript",
         "HTML",
-        "CSS",
+        "mcfunction",
+        "C++",
         "C",
-        "Batchfile",
-        "C#",
-        "MoonScript",
         "Makefile",
+        "CMake",
+        "Batchfile",
         "Mathematica",
+        "C#",
         "Lua",
+        "Python",
         "Kotlin",
         "Shell",
+        "MoonScript",
         "Objective-C++",
         "GAP",
         "ShaderLab",
@@ -1919,6 +1919,11 @@
         },
         {
             "date": "2026-12-16",
+            "count": 0,
+            "level": 0
+        },
+        {
+            "date": "2026-12-17",
             "count": 0,
             "level": 0
         }
