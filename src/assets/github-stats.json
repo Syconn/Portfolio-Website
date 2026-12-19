@@ -3,20 +3,20 @@
     "years_of_experience": "7+",
     "languages": [
         "Python",
-        "mcfunction",
         "Java",
         "GLSL",
-        "C",
-        "Makefile",
-        "C++",
         "TypeScript",
         "CSS",
         "JavaScript",
-        "CMake",
-        "Batchfile",
         "HTML",
-        "C#",
+        "C++",
+        "CMake",
+        "C",
+        "Makefile",
+        "mcfunction",
+        "Batchfile",
         "Mathematica",
+        "C#",
         "Lua",
         "Kotlin",
         "Shell",
@@ -1929,6 +1929,11 @@
         },
         {
             "date": "2026-12-18",
+            "count": 0,
+            "level": 0
+        },
+        {
+            "date": "2026-12-19",
             "count": 0,
             "level": 0
         }
