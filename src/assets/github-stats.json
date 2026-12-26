@@ -1,25 +1,25 @@
 {
-    "public_repos": 56,
+    "public_repos": 59,
     "years_of_experience": "7+",
     "languages": [
+        "Python",
+        "mcfunction",
         "Java",
         "GLSL",
         "C",
-        "Python",
-        "Makefile",
-        "mcfunction",
-        "C++",
-        "CMake",
         "TypeScript",
-        "CSS",
         "JavaScript",
-        "Batchfile",
         "HTML",
+        "Makefile",
+        "CSS",
         "Mathematica",
         "C#",
         "Lua",
         "Kotlin",
         "Shell",
+        "C++",
+        "CMake",
+        "Batchfile",
         "MoonScript",
         "Objective-C++",
         "GAP",
@@ -80,7 +80,7 @@
             "percent": 0.12
         }
     ],
-    "total_contributions": 436,
+    "total_contributions": 443,
     "contributions": [
         {
             "date": "2025-12-21",
@@ -1929,11 +1929,28 @@
         },
         {
             "date": "2026-12-25",
-            "count": 0,
-            "level": 0
+            "count": 2,
+            "level": 1
+        },
+        {
+            "date": "2026-12-26",
+            "count": 5,
+            "level": 2
         }
     ],
     "recent_repositories": [
+        {
+            "name": "Stonecutter-StarWars",
+            "commits": 1
+        },
+        {
+            "name": "Stonecutter-Template",
+            "commits": 1
+        },
+        {
+            "name": "TicTacToe",
+            "commits": 2
+        },
         {
             "name": "RetroBowl2",
             "commits": 12
@@ -1941,18 +1958,6 @@
         {
             "name": "Portfolio-Website",
             "commits": 100
-        },
-        {
-            "name": "StatsRepo",
-            "commits": 27
-        },
-        {
-            "name": "CodeSort",
-            "commits": 49
-        },
-        {
-            "name": "Syconn",
-            "commits": 4
         }
     ]
 }
