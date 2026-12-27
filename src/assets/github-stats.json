@@ -3,50 +3,50 @@
     "years_of_experience": "7+",
     "languages": [
         "Python",
-        "mcfunction",
         "Java",
         "GLSL",
+        "mcfunction",
+        "C++",
         "C",
+        "Makefile",
         "TypeScript",
+        "CSS",
         "JavaScript",
         "HTML",
-        "Makefile",
-        "CSS",
+        "CMake",
+        "MoonScript",
         "Mathematica",
         "C#",
         "Lua",
         "Kotlin",
         "Shell",
-        "C++",
-        "CMake",
         "Batchfile",
-        "MoonScript",
         "Objective-C++",
         "GAP",
         "ShaderLab",
         "HLSL"
     ],
     "total_languages": 23,
-    "lines_of_code": "1509739+",
+    "lines_of_code": "1510824+",
     "top_languages": [
         {
             "name": "JavaScript",
             "lines": 766695,
-            "percent": 50.78
+            "percent": 50.75
         },
         {
             "name": "C#",
             "lines": 395289,
-            "percent": 26.18
+            "percent": 26.16
         },
         {
             "name": "TypeScript",
             "lines": 127682,
-            "percent": 8.46
+            "percent": 8.45
         },
         {
             "name": "Java",
-            "lines": 67207,
+            "lines": 67214,
             "percent": 4.45
         },
         {
@@ -56,22 +56,22 @@
         },
         {
             "name": "C/C++ Header",
-            "lines": 16981,
-            "percent": 1.12
+            "lines": 17360,
+            "percent": 1.15
         },
         {
             "name": "CSS",
             "lines": 9742,
-            "percent": 0.65
+            "percent": 0.64
         },
         {
             "name": "C++",
-            "lines": 3649,
-            "percent": 0.24
+            "lines": 4142,
+            "percent": 0.27
         },
         {
             "name": "Gradle",
-            "lines": 2804,
+            "lines": 2919,
             "percent": 0.19
         },
         {
@@ -82,41 +82,6 @@
     ],
     "total_contributions": 443,
     "contributions": [
-        {
-            "date": "2025-12-21",
-            "count": 3,
-            "level": 1
-        },
-        {
-            "date": "2025-12-22",
-            "count": 2,
-            "level": 1
-        },
-        {
-            "date": "2025-12-23",
-            "count": 3,
-            "level": 1
-        },
-        {
-            "date": "2025-12-24",
-            "count": 0,
-            "level": 0
-        },
-        {
-            "date": "2025-12-25",
-            "count": 0,
-            "level": 0
-        },
-        {
-            "date": "2025-12-26",
-            "count": 0,
-            "level": 0
-        },
-        {
-            "date": "2025-12-27",
-            "count": 0,
-            "level": 0
-        },
         {
             "date": "2025-12-28",
             "count": 0,
@@ -1936,6 +1901,11 @@
             "date": "2026-12-26",
             "count": 5,
             "level": 2
+        },
+        {
+            "date": "2026-12-27",
+            "count": 0,
+            "level": 0
         }
     ],
     "recent_repositories": [
